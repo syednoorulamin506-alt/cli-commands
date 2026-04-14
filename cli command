@@ -1,0 +1,2 @@
+#command for the vm create with storage sku 
+az vm create --resource-group "kml_rg_main-320a21eaf201478e" --name "devops-vm" --image Ubuntu2204 --storage-sku Standard_LRS --generate-ssh-keys --size Standard_B2s
